@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aida Sattari · Analista de sistemas</title>
+  <meta name="description" content="Aida Sattari, analista de sistemas en Buenos Aires. Backend Java y Spring Boot, cloud. Proyecto en producción: Gestia.">
+  <meta property="og:title" content="Aida Sattari · Analista de sistemas">
+  <meta property="og:description" content="Del análisis al deploy: construyo sistemas confiables que funcionan en producción.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238a5a3c'/><text x='50%' y='58%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='40' fill='%23ede3d6'>A</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=11">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="dot"></span>Aida Sattari</a>
+  <nav>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">// Analista de sistemas · Buenos Aires</p>
+      <h1 class="name">Aida Sattari</h1>
+      <p class="tagline">Del análisis al deploy: construyo sistemas <em>confiables</em> que funcionan en producción.</p>
+      <p class="lead">Vi un problema real en mi propio comercio y decidí resolverlo: así nació <strong>Gestia</strong>, la plataforma web de gestión de productos y pedidos que creé y hoy está en producción.</p>
+      <ul class="meta">
+        <li>Análisis funcional</li>
+        <li>Backend Java · Cloud</li>
+        <li><span class="pulse"></span>Buscando mi primer trabajo en IT</li>
+      </ul>
+      <button id="sound" class="sound-btn" type="button" aria-pressed="false">🔊 Escuchá mi saludo</button>
+    </div>
+
+    <!-- card-mode: la imagen se ve como tarjeta (sirve si su fondo no es beige).
+         Cuando el avatar tenga fondo beige #EDE3D6, cambiá "card-mode" por "blend" para que se funda con la página. -->
+    <div class="hero-stage blend">
+      <!-- AVATAR: poné tus archivos en assets/avatar.webm y/o assets/avatar.mp4 (y assets/avatar-poster.jpg).
+           Mientras no haya video se muestra la imagen assets/avatar-poster.jpg; si tampoco existe, la ilustración del escritorio. -->
+      <video id="avatar" class="avatar" aria-label="Video de presentación de Aida" autoplay muted loop playsinline preload="auto" poster="assets/avatar-poster.jpg">
+        <source src="assets/avatar.mp4" type="video/mp4">
+        <source src="assets/avatar.webm" type="video/webm">
+      </video>
+
+      <img id="avatar-img" class="avatar-img" src="assets/avatar-poster.jpg" alt="" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()">
+
+      <svg id="desk" class="desk" viewBox="0 0 520 520" role="img">
+        <defs>
+          <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1d1a24"/><stop offset="1" stop-color="#121018"/>
+          </linearGradient>
+          <linearGradient id="deskTop" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#e2c7a6"/><stop offset="1" stop-color="#cfae89"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#ffb88a" stop-opacity=".45"/><stop offset="1" stop-color="#ffb88a" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="260" cy="470" rx="230" ry="22" fill="#5c2213" opacity=".35"/>
+        <circle cx="250" cy="200" r="190" fill="url(#glow)"/>
+        <!-- monitor -->
+        <rect x="95" y="70" width="320" height="200" rx="10" fill="#26222c"/>
+        <rect x="105" y="80" width="300" height="180" rx="4" fill="url(#screen)"/>
+        <g class="code" font-family="JetBrains Mono, monospace" font-size="10.5">
+          <text x="118" y="102" fill="#7a7590">@RestController</text>
+          <text x="118" y="118"><tspan fill="#e08a5c">public class</tspan><tspan fill="#f1e4d3"> PedidoController {</tspan></text>
+          <text x="130" y="138" fill="#7a7590">@PreAuthorize("hasRole('ADMIN')")</text>
+          <text x="130" y="154"><tspan fill="#e08a5c">@PostMapping</tspan><tspan fill="#9fc7a4">("/pedidos")</tspan></text>
+          <text x="130" y="170"><tspan fill="#f1e4d3">ResponseEntity&lt;Pedido&gt; crear(</tspan></text>
+          <text x="142" y="186" fill="#f1e4d3">@Valid @RequestBody PedidoDto dto) {</text>
+          <text x="154" y="202"><tspan fill="#e08a5c">return</tspan><tspan fill="#f1e4d3"> ok(service.crear(dto));</tspan></text>
+          <text x="130" y="218" fill="#f1e4d3">}</text>
+          <text x="118" y="234" fill="#f1e4d3">}</text>
+          <rect class="caret" x="128" y="226" width="6" height="11" fill="#ffb88a"/>
+        </g>
+        <!-- stand -->
+        <rect x="240" y="270" width="30" height="42" fill="#2e2a33"/>
+        <rect x="200" y="310" width="110" height="8" rx="4" fill="#2e2a33"/>
+        <!-- desk -->
+        <rect x="40" y="318" width="440" height="18" rx="4" fill="url(#deskTop)"/>
+        <rect x="70" y="336" width="14" height="128" fill="#3a2d2a"/>
+        <rect x="436" y="336" width="14" height="128" fill="#3a2d2a"/>
+        <!-- keyboard -->
+        <rect x="170" y="306" width="150" height="10" rx="3" fill="#3b3640"/>
+        <!-- mug -->
+        <rect x="370" y="284" width="30" height="34" rx="5" fill="#f3e6d4"/>
+        <path d="M400 292 q14 0 14 10 q0 10 -14 10" stroke="#f3e6d4" stroke-width="5" fill="none"/>
+        <g class="steam" stroke="#f6ead8" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7">
+          <path d="M378 276 q-6 -10 0 -20 q6 -10 0 -20"/>
+          <path d="M391 276 q-6 -10 0 -20 q6 -10 0 -20"/>
+        </g>
+        <!-- plant -->
+        <rect x="70" y="286" width="34" height="32" rx="4" fill="#8f3a22"/>
+        <g class="plant" fill="#6f8f62">
+          <ellipse cx="80" cy="268" rx="8" ry="20" transform="rotate(-20 80 268)"/>
+          <ellipse cx="92" cy="262" rx="8" ry="24"/>
+          <ellipse cx="102" cy="270" rx="7" ry="18" transform="rotate(24 102 270)"/>
+        </g>
+      </svg>
+    </div>
+
+    <a class="scroll-hint" href="#sobre-mi">scroll</a>
+  </section>
+
+  <!-- ================= SOBRE MÍ ================= -->
+  <section class="section" id="sobre-mi">
+    <div class="section-head reveal">
+      <p class="eyebrow">01 · Sobre mí</p>
+      <h2>Entender bien el problema antes de elegir la herramienta.</h2>
+    </div>
+    <div class="about reveal">
+      <figure class="photo">
+        <!-- FOTO: reemplazá assets/foto.jpg por tu foto (formato vertical 4:5) -->
+        <img id="foto" src="assets/foto.jpg" alt="Foto de Aida Sattari" onerror="this.remove()">
+        <div class="photo-fallback">A</div>
+      </figure>
+      <div class="about-text">
+        <p>Soy <strong>analista de sistemas</strong>, formada en el Instituto Tecnológico Beltrán, donde soy <strong>abanderada</strong>. Antes del software estudié Ingeniería del Deporte, y de esa etapa me quedó la costumbre de entender bien el problema antes de elegir la herramienta.</p>
+        <p><a href="https://gestiatech.com.ar" target="_blank" rel="noopener">Gestia</a> nació en mi propia pastelería: pedidos dispersos en distintos canales, stock difícil de controlar, poco seguimiento y casi ningún dato para tomar decisiones. Hoy está en producción y lidero un equipo de 3 personas con Scrum: ahí aprendí a llevar un sistema desde el análisis hasta el deploy, pensando en quien lo usa todos los días.</p>
+        <p>Me estoy formando en cloud: obtuve el <strong>Google Cloud Engineering Certificate</strong> (nov. 2026) y estoy preparando el examen <strong>Associate Cloud Engineer</strong>. Practiqué GKE y Terraform en laboratorios de Google Cloud.</p>
+        <div class="stack">
+          <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>MySQL</span><span>Redis</span><span>WebSocket</span><span>JUnit</span><span>GitHub Actions</span><span>Docker</span><span>Nginx</span><span>Linux</span><span>Google Cloud</span>
+        </div>
+        <p class="langs">Español · Persa · Inglés técnico</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCIA ================= -->
+  <section class="section" id="experiencia">
+    <div class="section-head reveal">
+      <p class="eyebrow">02 · Experiencia</p>
+      <h2>Dónde trabajé</h2>
+    </div>
+    <ol class="timeline">
+      <li class="reveal">
+        <div class="when">Actualidad</div>
+        <div class="what">
+          <h3>Gestia <span>· Backend y líder de equipo</span></h3>
+          <p>Plataforma de gestión de pedidos en producción (<a href="https://gestiatech.com.ar" target="_blank" rel="noopener">gestiatech.com.ar</a>).</p>
+          <ul>
+            <li>Backend en Java + Spring Boot con Spring Security (JWT y <code>@PreAuthorize</code>).</li>
+            <li>MySQL y Redis para caché y blacklist de tokens.</li>
+            <li>Actualizaciones en tiempo real con WebSocket (STOMP) y bloqueo pesimista para evitar conflictos de concurrencia.</li>
+            <li>Integración con Mercado Pago desacoplada por interfaces.</li>
+            <li>Tests con JUnit en CI con GitHub Actions; deploy con Docker Compose, Nginx y Cloudflare en un VPS Linux.</li>
+            <li>Lidero un equipo de 3 personas con Scrum.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="when">Emprendimiento</div>
+        <div class="what">
+          <h3>Pastelería propia <span>· Emprendimiento</span></h3>
+          <p>Gestiono pedidos, stock y clientes de mi propio comercio. Ahí detecté los problemas que después resolví con Gestia.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="when">Formación</div>
+        <div class="what">
+          <h3>Instituto Tecnológico Beltrán <span>· Tecnicatura en Análisis de Sistemas</span></h3>
+          <p>En curso, egreso dic. 2026 · Abanderada.</p>
+          <h3 class="mt">Google Cloud <span>· Cloud Engineering Certificate (nov. 2026)</span></h3>
+          <p>Preparando el examen Associate Cloud Engineer.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= PROYECTOS ================= -->
+  <section class="section" id="proyectos">
+    <div class="section-head reveal">
+      <p class="eyebrow">03 · Proyectos</p>
+      <h2>Qué construí</h2>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <p class="card-tag">En producción</p>
+        <h3>Gestia · caso de estudio</h3>
+        <p>Arquitectura, decisiones técnicas y deploy de una plataforma de gestión de pedidos. Desarrollé el backend en Java + Spring Boot; el frontend en Angular lo construí con desarrollo asistido por IA.</p>
+        <div class="tags"><span>Spring Boot</span><span>JWT</span><span>Redis</span><span>STOMP</span><span>Docker</span></div>
+        <div class="links"><a href="https://github.com/str-aida/gestia" target="_blank" rel="noopener">GitHub ↗</a><a href="https://gestiatech.com.ar" target="_blank" rel="noopener">Sitio ↗</a></div>
+      </article>
+      <article class="card reveal">
+        <p class="card-tag">IA aplicada</p>
+        <h3>Gestia Copilot</h3>
+        <p>Asistente de negocio multiagente que responde consultas sobre ventas, productos y clientes en lenguaje natural, en modo solo lectura. Lo construí con desarrollo asistido por IA.</p>
+        <div class="tags"><span>Python</span><span>Google ADK</span><span>Gemini</span></div>
+        <div class="links"><a href="https://github.com/str-aida/gestia-ai-business-assistant" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+      <article class="card reveal">
+        <p class="card-tag">Análisis</p>
+        <h3>Gestia · análisis funcional y QA</h3>
+        <p>Requerimientos, diagramas UML, documentación de APIs, casos de prueba y análisis de riesgos del sistema.</p>
+        <div class="tags"><span>UML</span><span>QA</span><span>APIs</span></div>
+        <div class="links"><a href="https://github.com/str-aida/gestia-analisis-funcional" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+      <article class="card card-soon reveal">
+        <p class="card-tag">En desarrollo</p>
+        <h3>Próximo proyecto</h3>
+        <p>Estoy construyendo nuevos proyectos de portfolio con Spring Boot 3, PostgreSQL y cloud. Los voy a ir sumando acá.</p>
+        <div class="tags"><span>Java 21</span><span>PostgreSQL</span><span>GCP</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= CONTACTO ================= -->
+  <section class="section contact" id="contacto">
+    <div class="reveal">
+      <p class="eyebrow">04 · Contacto</p>
+      <h2>¿Hablamos?</h2>
+      <p class="lead">Busco mi primer trabajo en IT en Buenos Aires: análisis de sistemas, backend Java o cloud.</p>
+      <div class="contact-links">
+        <a class="btn" href="mailto:aida.sattari@gmail.com">aida.sattari@gmail.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/aida-sattari-str" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn ghost" href="https://github.com/str-aida" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">© <span id="year"></span> Aida Sattari</footer>
+
+<script src="js/main.js?v=11"></script>
+</body>
+</html>
