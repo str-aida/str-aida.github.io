@@ -160,3 +160,24 @@ code{font-family:var(--mono);font-size:.88em;background:var(--cream-2);padding:.
   .code text{opacity:1}
 }
 @media (max-height:820px){.scroll-hint{display:none}}
+
+/* ---------- GESTIA EN ACCIÓN ---------- */
+.showcase{background:var(--card);border:1px solid rgba(42,26,20,.08);border-radius:22px;padding:clamp(1rem,2.5vw,1.8rem)}
+.tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem}
+.tabs button{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;cursor:pointer;border:1px solid rgba(138,90,60,.3);background:transparent;color:var(--terra-d);padding:.55rem 1rem;border-radius:999px;transition:background .2s,color .2s}
+.tabs button:hover{background:rgba(138,90,60,.08)}
+.tabs button[aria-selected="true"]{background:var(--terra);color:#f6efe5;border-color:var(--terra)}
+.tabpanel{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:1.6rem;align-items:center;margin:0}
+.tabpanel[hidden]{display:none}
+.frame{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -30px rgba(60,40,25,.55);border:1px solid rgba(42,26,20,.08)}
+.frame .dots{display:flex;gap:6px;padding:.55rem .8rem;background:#f1ebe3;border-bottom:1px solid rgba(42,26,20,.06)}
+.frame .dots i{width:9px;height:9px;border-radius:50%;background:#d9cbbb}
+.frame img{width:100%;height:auto}
+.frame a{display:block;cursor:zoom-in}
+.tabpanel figcaption p{font-family:var(--serif);font-size:1.15rem;line-height:1.45;color:var(--ink);margin-bottom:1rem}
+.tabpanel figcaption .tags{margin-top:0}
+@media (max-width:860px){
+  .tabpanel{grid-template-columns:1fr}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem}
+  .tabs button{white-space:nowrap}
+}

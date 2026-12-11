@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=12">
+  <link rel="stylesheet" href="css/styles.css?v=14">
 </head>
 <body>
 
@@ -21,6 +21,7 @@
   <nav>
     <a href="#sobre-mi">Sobre mí</a>
     <a href="#experiencia">Experiencia</a>
+    <a href="#gestia">Gestia</a>
     <a href="#proyectos">Proyectos</a>
     <a href="#contacto">Contacto</a>
   </nav>
@@ -178,10 +179,66 @@
     </ol>
   </section>
 
+  <!-- ================= GESTIA EN ACCIÓN ================= -->
+  <section class="section" id="gestia">
+    <div class="section-head reveal">
+      <p class="eyebrow">03 · Gestia en acción</p>
+      <h2>Problemas reales, resueltos en un solo lugar.</h2>
+    </div>
+
+    <div class="showcase reveal">
+      <div class="tabs" role="tablist" aria-label="Módulos de Gestia">
+        <button role="tab" aria-selected="true" aria-controls="t-marca" id="b-marca">Marca blanca</button>
+        <button role="tab" aria-selected="false" aria-controls="t-soporte" id="b-soporte">Soporte en vivo</button>
+        <button role="tab" aria-selected="false" aria-controls="t-analitica" id="b-analitica">Analítica</button>
+        <button role="tab" aria-selected="false" aria-controls="t-copilot" id="b-copilot">Copilot</button>
+        <button role="tab" aria-selected="false" aria-controls="t-auditoria" id="b-auditoria">Auditoría</button>
+      </div>
+
+      <div class="panels">
+        <figure class="tabpanel" role="tabpanel" id="t-marca" aria-labelledby="b-marca">
+          <div class="frame"><span class="dots"><i></i><i></i><i></i></span><a href="assets/gestia/marca-blanca.jpg" target="_blank" rel="noopener" title="Ver en tamaño completo"><img src="assets/gestia/marca-blanca.jpg" alt="Configuración de marca en Gestia: logo y color primario del negocio" loading="lazy"></a></div>
+          <figcaption>
+            <p>Cada negocio usa Gestia con su logo y sus colores. Pedidos, productos, cupones y personal, en un solo panel en lugar de varias apps y planillas.</p>
+            <div class="tags"><span>Marca blanca</span><span>Multi-negocio</span><span>Angular</span></div>
+          </figcaption>
+        </figure>
+        <figure class="tabpanel" role="tabpanel" id="t-soporte" aria-labelledby="b-soporte" hidden>
+          <div class="frame"><span class="dots"><i></i><i></i><i></i></span><a href="assets/gestia/soporte.jpg" target="_blank" rel="noopener" title="Ver en tamaño completo"><img src="assets/gestia/soporte.jpg" alt="Consola de soporte en vivo de Gestia con chat vinculado a un pedido" loading="lazy"></a></div>
+          <figcaption>
+            <p>El cliente sigue el estado de su pedido y chatea con el comercio en tiempo real. Cada conversación queda vinculada al pedido.</p>
+            <div class="tags"><span>WebSocket · STOMP</span><span>Seguimiento de pedidos</span></div>
+          </figcaption>
+        </figure>
+        <figure class="tabpanel" role="tabpanel" id="t-analitica" aria-labelledby="b-analitica" hidden>
+          <div class="frame"><span class="dots"><i></i><i></i><i></i></span><a href="assets/gestia/analitica.jpg" target="_blank" rel="noopener" title="Ver en tamaño completo"><img src="assets/gestia/analitica.jpg" alt="Panel de analítica de Gestia: evolución de ventas, mejores clientes y estado de pedidos" loading="lazy"></a></div>
+          <figcaption>
+            <p>Ventas, mejores clientes, estados de pedidos, métodos de pago y tipos de entrega, a la vista para decidir.</p>
+            <div class="tags"><span>Spring Boot</span><span>MySQL</span><span>Redis</span></div>
+          </figcaption>
+        </figure>
+        <figure class="tabpanel" role="tabpanel" id="t-copilot" aria-labelledby="b-copilot" hidden>
+          <div class="frame"><span class="dots"><i></i><i></i><i></i></span><a href="assets/gestia/copilot.jpg" target="_blank" rel="noopener" title="Ver en tamaño completo"><img src="assets/gestia/copilot.jpg" alt="Gestia Copilot, asistente de IA para consultas del negocio" loading="lazy"></a></div>
+          <figcaption>
+            <p>Si falta un dato para decidir, el admin se lo pregunta al Copilot: ventas, productos más vendidos, mejores clientes o bajo stock.</p>
+            <div class="tags"><span>Python</span><span>Google ADK</span><span>Gemini</span></div>
+          </figcaption>
+        </figure>
+        <figure class="tabpanel" role="tabpanel" id="t-auditoria" aria-labelledby="b-auditoria" hidden>
+          <div class="frame"><span class="dots"><i></i><i></i><i></i></span><a href="assets/gestia/auditoria.jpg" target="_blank" rel="noopener" title="Ver en tamaño completo"><img src="assets/gestia/auditoria.jpg" alt="Registro de auditoría de Gestia con cada cambio, usuario y valor anterior y nuevo" loading="lazy"></a></div>
+          <figcaption>
+            <p>Cada cambio queda registrado: quién, cuándo, qué valor tenía y cuál tiene ahora. Tres roles (admin, empleado y cliente), cada uno autenticado con JWT y con acceso solo a lo suyo.</p>
+            <div class="tags"><span>JWT</span><span>Spring Security</span><span>@PreAuthorize</span></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= PROYECTOS ================= -->
   <section class="section" id="proyectos">
     <div class="section-head reveal">
-      <p class="eyebrow">03 · Proyectos</p>
+      <p class="eyebrow">04 · Proyectos</p>
       <h2>Qué construí</h2>
     </div>
     <div class="cards">
@@ -218,7 +275,7 @@
   <!-- ================= CONTACTO ================= -->
   <section class="section contact" id="contacto">
     <div class="reveal">
-      <p class="eyebrow">04 · Contacto</p>
+      <p class="eyebrow">05 · Contacto</p>
       <h2>¿Hablamos?</h2>
       <p class="lead">Busco mi primer trabajo en IT en Buenos Aires: análisis de sistemas, backend Java o cloud.</p>
       <div class="contact-links">
@@ -232,6 +289,6 @@
 
 <footer class="footer">© <span id="year"></span> Aida Sattari</footer>
 
-<script src="js/main.js?v=12"></script>
+<script src="js/main.js?v=14"></script>
 </body>
 </html>

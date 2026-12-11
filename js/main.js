@@ -64,3 +64,14 @@ const io = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Pestañas de "Gestia en acción".
+document.querySelectorAll('.tabs [role="tab"]').forEach((tab) => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tabs [role="tab"]').forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  });
+});
